@@ -1,0 +1,25 @@
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.log
+
+# Flutter/Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/build/
+**/coverage/
+
+# Native build caches
+**/.gradle/
+**/android/local.properties
+**/ios/Flutter/.last_build_id
+
+# Secrets
+.env
+.env.*
+!.env.example
